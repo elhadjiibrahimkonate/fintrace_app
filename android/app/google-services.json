@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "902325234412",
+    "project_id": "fintraceapp",
+    "storage_bucket": "fintraceapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:902325234412:android:bcff7be7be1d08e6a093c9",
+        "android_client_info": {
+          "package_name": "com.example.fintrace_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxeUjPDExD_Ovvy57CrZ0JLCtO-Wr9G6E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
